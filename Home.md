@@ -13,8 +13,8 @@ with OCaml 4.11 and CamlP5 8.00-alpha
 
 ### WIP
 
-1. install perl or revise on how to create camlp5 executable
-2. try fix `libmojave` using files from omake, the C files have extra trouble building on macOS
+1. install perl (for me) and revise on create camlp5 executable using `mkcamlp5` instead.
+2. try fix `libmojave`, the C files have extra trouble building on macOS. Seems Omake expunged the C files and cleanup unused OCaml definitions.
 3. MetaPRL parser.
 
 ### TODO
