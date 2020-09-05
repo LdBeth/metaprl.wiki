@@ -15,7 +15,7 @@ with OCaml 4.11 and CamlP5 8.00-alpha
 
 1. MetaPRL, OCaml parser. get to understand new CamlP5 API
 2. `libmojave` shall no more be problematic
-3. variabla compatibility issues
+3. various compatibility issues
 
 ### TODO
 
