@@ -9,13 +9,13 @@ with OCaml 4.11 and CamlP5 8.00-alpha
 * start work on github source instead of old svn version
 * fix macro preprocessor on CamlP5
 * custom `ocamldep` already works
-
+* generate macro preprocessor executable now works without patching CamlP5
 
 ### WIP
 
-1. install perl (for me) and revise on create camlp5 executable using `mkcamlp5` instead.
-2. try fix `libmojave`, the C files have extra trouble building on macOS. Seems Omake expunged the C files and cleanup unused OCaml definitions.
-3. MetaPRL parser.
+1. MetaPRL, OCaml parser. get to understand new CamlP5 API
+2. `libmojave` shall no more be problematic
+3. variabla compatibility issues
 
 ### TODO
 
