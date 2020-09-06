@@ -2,7 +2,7 @@ Welcome to the metaprl wiki!
 
 # Progress on porting
 
-with OCaml 4.11 and CamlP5 8.00-alpha
+with OCaml 4.11 and CamlP5 <s>8.00-alpha</s> 7.12
 
 ### DONE
 * figure out how to use `omake`.
@@ -24,6 +24,11 @@ with OCaml 4.11 and CamlP5 8.00-alpha
 * test document tool set. latex stuff, etc.
 * maybe need to redesign the editor interface. first get the command line (HOL98 style interface) work.
 
-# CamlP5 API
+
+# CamlP5 7.12
+
+* `main/pcaml.cmx` and `main/reloc.cmx` needs to be copied to camlp5 install dir
+
+# CamlP5 8.00 API
 
 The 8.00-alpha API is undocumented, however syntax changes can be referred in https://github.com/camlp5/camlp5/blob/master/test/quot_r.ml
