@@ -2,7 +2,7 @@ Welcome to the metaprl wiki!
 
 # Progress on porting
 
-with OCaml 4.11 and CamlP5 <s>8.00-alpha</s> 7.12
+with OCaml 4.11 and CamlP5 <s>8.00-alpha</s> <s>7.12</s> 7.13 for 7.12 lacks `cmx` version of some files.
 
 ### DONE
 * figure out how to use `omake`.
@@ -10,20 +10,24 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha</s> 7.12
 * fix macro preprocessor on CamlP5
 * custom `ocamldep` already works
 * generate macro preprocessor executable now works without patching CamlP5
+* `libmojave` shall no more be problematic
+* The shell interface is working now
 
 ### WIP
 
-1. MetaPRL, OCaml parser. get to understand new CamlP5 API
-2. `libmojave` shall no more be problematic
-3. various compatibility issues
+#### HIGH PIRO
+1. various compatibility issues
+2. check theories and parse issues
+3. see what we can do to improver the browser interface
+4. check refiner
+
+#### LOW PIOR
+1. Get to understand new CamlP5 API
+
 
 ### TODO
 
-
-* refiner
 * test document tool set. latex stuff, etc.
-* maybe need to redesign the editor interface. first get the command line (HOL98 style interface) work.
-
 
 # CamlP5 7.12
 
