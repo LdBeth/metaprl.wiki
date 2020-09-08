@@ -16,18 +16,19 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha</s> <s>7.12</s> 7.13 for 7.12 lacks `cm
 ### WIP
 
 #### HIGH PIRO
-1. various compatibility issues
-2. check theories and parse issues
-3. see what we can do to improver the browser interface
-4. check refiner
+1. various compatibility issues: http server sometimes `SIGSEGV`
+2. check theories and parse issues: saving and export theory seems cannot read back
+4. check is refiner working properly
 
 #### LOW PIOR
 1. Get to understand new CamlP5 API
+2. improver the browser interface
 
 
 ### TODO
 
 * test document tool set. latex stuff, etc.
+* rewrite to more idiomatic OCaml code.
 
 # CamlP5 7.12
 
