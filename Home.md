@@ -12,6 +12,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha</s> <s>7.12</s> 7.13 for 7.12 lacks `cm
 * generate macro preprocessor executable now works without patching CamlP5
 * `libmojave` shall no more be problematic
 * The shell interface is working now
+* fixed parsing negative number
 
 ### WIP
 
@@ -20,7 +21,6 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha</s> <s>7.12</s> 7.13 for 7.12 lacks `cm
 2. check theories and parse issues: 
     * saving seems has no effect
     * exported theory cannot read back
-    * `(-1)` is treated as function application of type `int -> int` rather than negative number `-1 : int`
 3. check is refiner working properly
 
 #### LOW PIOR
@@ -40,3 +40,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha</s> <s>7.12</s> 7.13 for 7.12 lacks `cm
 # CamlP5 8.00 API
 
 The 8.00-alpha API is undocumented, however syntax changes can be referred in https://github.com/camlp5/camlp5/blob/master/test/quot_r.ml
+
+# Ensemble
+
+The Ensemble based distributed refiner haven't been used for a long period. Bring back this feature might also require reviving the Ensemble code.
