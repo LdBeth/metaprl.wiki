@@ -12,7 +12,8 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha</s> <s>7.12</s> 7.13 for 7.12 lacks `cm
 * generate macro preprocessor executable now works without patching CamlP5
 * `libmojave` shall no more be problematic
 * The shell interface is working now, browsing theory `itt/core` shall not be a problem
-* fixed parsing negative number
+* fixed parsing negative number, temporarily by handler a special case of `-` application
+* fixed Ploc filename causes `check' not working
 
 ### WIP
 
