@@ -14,19 +14,19 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha</s> <s>7.12</s> 7.13 for 7.12 lacks `cm
 * The shell interface is working now, browsing theory `itt/core` shall not be a problem
 * fixed parsing negative number, temporarily by handler a special case of `-` application
 * fixed Ploc filename causes `check' not working
+* refiner shows no problem
 
 ### WIP
 
 #### HIGH PIRO
 1. various compatibility issues: http server sometimes `SIGSEGV`
-2. check theories and parse issues: 
-    * saving seems has no effect
+2. check theories and parse issues:
     * exported theory cannot read back
-3. check is refiner working properly
 
 #### LOW PIOR
-1. Get to understand new CamlP5 API
-2. improver the browser interface
+1. Get to understand new CamlP5 8.00 API
+2. Improving the organization and structure of filter module after the formal release of CamlP5 8.00, current version lacks extensibility layer for quotations and relies on ad hoc plug in into the OCaml syntax.
+3. improving the browser interface
 
 
 ### TODO
