@@ -1,8 +1,16 @@
 # Installation
 
-Install OCaml 4.11.0 (later version might also work) and CamlP5 7.13 (the only working version), and OMake. I installed these all from source tarball without `opam`, so maybe a little tweak is needed if you're using `opam`.
+Install OCaml 4.11.0 (later version might also work) and CamlP5 7.13 (the only working version), and OMake. I installed these all from source tarball without `opam`, so maybe a little tweak is needed if you're using `opam`. The CamlP5 requires a tweak, before compile CamlP5 change the 
 
-clone [owo-lang/metaprl](https://github.com/owo-lang/metaprl) and [owo-lang/libmojave](https://github.com/owo-lang/libmojave), `cd metaprl` and check out branch `camlp5-7.13`. Symlink the `libmojave` repo to `metaprl/libmojave`. `omake` it and it should build.
+    Plexer.dollar_for_antiquotation.val := False;
+
+line to
+
+    Plexer.dollar_for_antiquotation.val := True;
+
+in `etc/pa_o.ml`. And `./configure` it to use strict mode, which means `camlp5 -pmode` should give `strict`. Read CamlP5's manual for details.
+
+clone [owo-lang/metaprl](https://github.com/owo-lang/metaprl) and [owo-lang/libmojave](https://github.com/owo-lang/libmojave), `cd metaprl` and check out branch `camlp5-7.13`. Symlink the `libmojave` repo to `metaprl/libmojave`. `omake` it <s>and it should build</s>, while it is building it would complain missing some `.cmx` or `.cmo` files, just copy the missing files from CamlP5 building directory to the installed `/usr/local/lib/ocaml/camlp5`.
 
 # Running
 
