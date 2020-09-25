@@ -47,4 +47,4 @@ The 8.00-alpha API is undocumented, however syntax changes can be referred in ht
 
 # Ensemble
 
-The Ensemble based distributed refiner haven't been used for a long period. Bring back this feature might also require reviving the Ensemble code.
+The Ensemble based distributed refiner haven't been used in MetaPRL for a long period. Ensemble has been revived in https://github.com/chetmurthy/ensemble and the latest version works on 4.10.0.
