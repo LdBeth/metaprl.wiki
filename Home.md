@@ -34,6 +34,9 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha</s> <s>7.12</s> 7.13 for 7.12 lacks `cm
 * test document tool set. latex stuff, etc.
 * consider rewrite to more idiomatic OCaml code.
 
+# `flambda`
+Please don use `flambda`, it is currently incompatible due to cross module optimization not work well with `make` style building systems. See https://github.com/ocaml/ocaml/issues/7645
+
 # CamlP5 7.13
 
 * `main/pcaml.cmx` and `main/reloc.cmx` needs to be copied to camlp5 install dir
