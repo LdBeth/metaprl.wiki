@@ -20,11 +20,12 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha</s> <s>7.12</s> 7.13 for 7.12 lacks `cm
 ### WIP
 
 #### HIGH PIRO
-1. various compatibility issues: http server sometimes `SIGSEGV`
+1. Disable saving if theorems are just checked?
 2. Get to understand new CamlP5 8.00 API, finish migration.
 3. Working with CamlP5 developers for filter module porting.
 
 #### LOW PIOR
+1. http server sometimes `SIGSEGV`
 3. improving the browser interface, need someone good a HTTP server, web design.
 
 
