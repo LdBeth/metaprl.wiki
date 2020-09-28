@@ -22,7 +22,8 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha</s> <s>7.12</s> 7.13 for 7.12 lacks `cm
 #### HIGH PIRO
 1. Disable saving if theorems are just checked?
 2. Get to understand new CamlP5 8.00 API, finish migration.
-  - Completely rewrite `filter_ocaml`, consider using some code generation techniques.
+   - Completely rewrite `filter_ocaml`, consider using some code generation techniques.
+   - Workout the term grammar, figuring out the lexing issue.
 3. Working with CamlP5 developers for filter module porting.
 
 #### LOW PIOR
