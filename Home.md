@@ -47,6 +47,10 @@ Please don't use `flambda`, it is currently incompatible due to cross module opt
 
 The 8.00-alpha API is undocumented, however syntax changes can be referred in https://github.com/camlp5/camlp5/blob/master/test/quot_r.ml
 
+## PPX
+
+Consider add "hashconsing" to term data structures.
+
 # Ensemble
 
 The Ensemble based distributed refiner haven't been used in MetaPRL for a long period. Ensemble has been revived in https://github.com/chetmurthy/ensemble and the latest version works on 4.10.0.
