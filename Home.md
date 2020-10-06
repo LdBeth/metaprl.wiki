@@ -2,7 +2,9 @@ Welcome to the metaprl wiki!
 
 # Progress on porting
 
-with OCaml 4.11 and CamlP5 <s>8.00-alpha</s> <s>7.12</s> 7.13 for 7.12 lacks `cmx` version of some files.
+with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7.12 lacks `cmx` version of some files.
+
+*Please consider leave a message here if you're interested in contributing/using MetaPRL.*
 
 ### DONE
 * figure out how to use `omake`.
