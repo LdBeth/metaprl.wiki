@@ -18,6 +18,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 * fixed Ploc filename causes `check' not working
 * refiner shows no problem
 * solved exported theory file checksum overflow.
+* Good news is document generation is still working well. Still need to figure out how to use OMake to generate documents though.
 
 ### WIP
 
@@ -35,7 +36,6 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 
 ### TODO
 
-* test document tool set. latex stuff, etc.
 * consider rewrite to more idiomatic OCaml code.
 
 # `flambda`
