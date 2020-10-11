@@ -31,3 +31,5 @@ The first step in creating a logic is creating a module for each of the logical 
 These are the parts to the tutorial:
 
 * [[Getting started|get-start]]
+* A Constructive Logic
+    - [[Well-formedness of terms|wf-of-terms]]
