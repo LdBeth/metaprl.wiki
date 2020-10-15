@@ -18,7 +18,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 * fixed Ploc filename causes `check' not working
 * refiner shows no problem
 * solved exported theory file checksum overflow.
-* Good news is document generation is still working well. Still need to figure out how to use OMake to generate documents though.
+* The document generation is still working well. Still need to migrate the rest of the theories to generate full documentation.
 
 ### WIP
 
@@ -52,7 +52,7 @@ The 8.00-alpha API is undocumented, however syntax changes can be referred in ht
 
 ## PPX
 
-Consider add "hashconsing" to term data structures.
+Consider add "hashconsing" to term data structures. Also we might use auto code generation for `filter_ocaml`
 
 # Ensemble
 
