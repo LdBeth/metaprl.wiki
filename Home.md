@@ -37,6 +37,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 ### TODO
 
 * consider rewrite to more idiomatic OCaml code.
+* Add fuzzy matching for `cd`, so one can write `liFor2` for `listFormation2` in the REPL.
 
 # `flambda`
 Please don't use `flambda`, it is currently incompatible due to cross module optimization not work well with `make` style building systems. See https://github.com/ocaml/ocaml/issues/7645
