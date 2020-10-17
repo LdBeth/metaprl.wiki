@@ -58,3 +58,7 @@ Consider add "hashconsing" to term data structures. Also we might use auto code 
 # Ensemble
 
 The Ensemble based distributed refiner haven't been used in MetaPRL for a long period. Ensemble has been revived in https://github.com/chetmurthy/ensemble and the latest version works on 4.10.0.
+
+# OMake
+
+OMake was created as the primary building system used by MetaPRL. Recent version (10.0.3) of OMake should work well. Please don't install OMake from OPAM since that one won't find out proper location of preset files, so just build and install from source.
