@@ -30,7 +30,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
    - Working with CamlP5 developers for filter module porting.
 
 #### LOW PIOR
-1. http server sometimes `SIGSEGV`
+1. http server sometimes `SIGSEGV`, it seems getting much better when safe string issue has been fixed in C files, but I'm not sure if it is relevant.
 3. improving the browser interface, need someone good at HTTP server programming, web design.
 3. Find a way to test MathBus connection.
 
