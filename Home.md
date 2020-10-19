@@ -23,7 +23,8 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 ### WIP
 
 #### HIGH PIRO
-1. Disable saving if theorems are just checked?
+1. Disable saving if theorems are just checked? This can reduce time exiting the cli.
+2. using the `pa_macro` come with CamlP5, move the adding `INCLUDE` feature to `util/pa_macro_include`.
 2. Get to understand new CamlP5 8.00 API, finish migration.
    - Completely rewrite `filter_ocaml`, consider using some code generation techniques. Consider remove some never used features, such as OOP.
    - Workout the term grammar, implement a replacement to `pa_o` with minimal supports to OCaml grammar. First test this grammar on 7.13 branch.
