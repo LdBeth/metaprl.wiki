@@ -19,6 +19,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 * refiner shows no problem
 * solved exported theory file checksum overflow.
 * The document generation is still working well. Still need to migrate the rest of the theories to generate full documentation.
+* fix Lm_num hashing issue by replace the bigint implementation by Zarith.
 
 ### WIP
 
@@ -64,3 +65,7 @@ The Ensemble based distributed refiner haven't been used in MetaPRL for a long p
 # OMake
 
 OMake was created as the primary building system used by MetaPRL. Recent version (10.0.3) of OMake should work well. Please don't install OMake from OPAM since that one won't find out proper location of preset files, so just build and install from source.
+
+# Zarith
+
+MetaPRL now depends on Zarith, which requires either GMP or MPIR.
