@@ -19,7 +19,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 * refiner shows no problem
 * solved exported theory file checksum overflow.
 * The document generation is still working well. Still need to migrate the rest of the theories to generate full documentation.
-* fix Lm_num hashing issue by replace the bigint implementation by Zarith.
+* fix `Lm_num` hashing issue by replace the bigint implementation by Zarith.
 
 ### WIP
 
@@ -42,6 +42,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 * Add fuzzy matching for `cd`, so one can write `liFor2` for `listFormation2` in the REPL.
 * continue to develop LF.
 * tear apart the repo so the theories go to a separate one.
+* use `ocamlfind` for dependency management.
 
 # `flambda`
 Please don't use `flambda`, it is currently incompatible due to cross module optimization not work well with `make` style building systems. See https://github.com/ocaml/ocaml/issues/7645
