@@ -25,7 +25,6 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 
 #### HIGH PIRO
 1. Disable saving if theorems are just checked? This can reduce time exiting the cli.
-2. using the `pa_macro` come with CamlP5, move the adding `INCLUDE` feature to `util/pa_macro_include`.
 2. Get to understand new CamlP5 8.00 API, finish migration.
    - Completely rewrite `filter_ocaml`, consider using some code generation techniques. Consider remove some never used features, such as OOP.
    - Workout the term grammar, implement a replacement to `pa_o` with minimal supports to OCaml grammar. First test this grammar on 7.13 branch.
@@ -33,7 +32,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 
 #### LOW PIOR
 1. http server sometimes `SIGSEGV`, it seems getting much better when safe string issue has been fixed in C files, but I'm not sure if it is relevant.
-3. improving the browser interface, need someone good at HTTP server programming, web design.
+2. improving the browser interface, need someone good at HTTP server programming, web design.
 3. Find a way to test MathBus connection.
 4. Improve `mprun`, figuring out `Shell_p4`.
 5. Libmojave's new `MakePrintf` implementation is somewhat buggy. Since it haven't been used much in MetaPRL, maybe should just consider remove it.
@@ -45,6 +44,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 * continue to develop LF.
 * tear apart the repo so the theories go to a separate one.
 * use `ocamlfind` for dependency management.
+* move from `pa_macro` to `cppo` for preprocessor.
 
 # `flambda`
 Please don't use `flambda`, it is currently incompatible due to cross module optimization not work well with `make` style building systems. See https://github.com/ocaml/ocaml/issues/7645
