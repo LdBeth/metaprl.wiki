@@ -45,6 +45,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 * tear apart the repo so the theories go to a separate one.
 * use `ocamlfind` for dependency management.
 * move from `pa_macro` to `cppo` for preprocessor.
+* currently, theories cannot be displayed if they are not sub theories of `Shell`. Try improve this mechanism.
 
 # `flambda`
 Please don't use `flambda`, it is currently incompatible due to cross module optimization not work well with `make` style building systems. See https://github.com/ocaml/ocaml/issues/7645
