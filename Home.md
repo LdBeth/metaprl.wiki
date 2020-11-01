@@ -20,11 +20,12 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 * solved exported theory file checksum overflow.
 * The document generation is still working well. Still need to migrate the rest of the theories to generate full documentation.
 * fix `Lm_num` hashing issue by replace the bigint implementation by Zarith.
+* revive ITT tests.
 
 ### WIP
+- figuring out the Omega tests, JProver etc.
 
 #### HIGH PIRO
-1. Disable saving if theorems are just checked? This can reduce time exiting the cli.
 2. Get to understand new CamlP5 8.00 API, finish migration.
    - Completely rewrite `filter_ocaml`, consider using some code generation techniques. Consider remove some never used features, such as OOP.
    - Workout the term grammar, implement a replacement to `pa_o` with minimal supports to OCaml grammar. First test this grammar on 7.13 branch.
