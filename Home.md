@@ -18,9 +18,10 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 * fixed Ploc filename causes `check' not working
 * refiner shows no problem
 * solved exported theory file checksum overflow.
-* The document generation is still working well. Still need to migrate the rest of the theories to generate full documentation.
+* The document generation is working well. Although some styling issue should be fixed.
 * fix `Lm_num` hashing issue by replace the bigint implementation by Zarith.
 * revive ITT tests.
+* fixed looping bug in libmojave’s `MakePrintf`
 
 ### WIP
 - figuring out the Omega tests, JProver etc.
@@ -35,18 +36,19 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 1. http server sometimes `SIGSEGV`, it seems getting much better when safe string issue has been fixed in C files, but I'm not sure if it is relevant.
 2. improving the browser interface, need someone good at HTTP server programming, web design.
 3. Find a way to test MathBus connection.
-4. Improve `mprun`, figuring out `Shell_p4`.
-5. Libmojave's new `MakePrintf` implementation is somewhat buggy. Since it haven't been used much in MetaPRL, maybe should just consider remove it.
+4. Improve `mprun`, the OCaml repl, figuring out how `Shell_p4` work with the toplevel.
+5. Libmojave's `MakePrintf` haven't been used much in MetaPRL, maybe should just consider remove it.
 
 ### TODO
 
 * consider rewrite to more idiomatic OCaml code.
 * Add fuzzy matching for `cd`, so one can write `liFor2` for `listFormation2` in the REPL.
-* continue to develop LF.
+* continue to develop LF theory.
 * tear apart the repo so the theories go to a separate one.
 * use `ocamlfind` for dependency management.
 * move from `pa_macro` to `cppo` for preprocessor.
 * currently, theories cannot be displayed if they are not sub theories of `Shell`. Try improve this mechanism.
+* the result program is about 40MB if whole itt theory is linked, which slows down the startup time, consider load theory modules after toplevel gets started.
 
 # `flambda`
 Please don't use `flambda`, it is currently incompatible due to cross module optimization not work well with `make` style building systems. See https://github.com/ocaml/ocaml/issues/7645
