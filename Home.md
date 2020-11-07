@@ -22,6 +22,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 * fix `Lm_num` hashing issue by replace the bigint implementation by Zarith.
 * revive ITT tests.
 * fixed looping bug in libmojave’s `MakePrintf`
+* use functions from Zarith in tactics.
 
 ### WIP
 - figuring out the Omega tests, JProver etc.
@@ -50,7 +51,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 * move from `pa_macro` to `cppo` for preprocessor.
 * currently, theories cannot be displayed if they are not sub theories of `Shell`. Try improve this mechanism.
 * the result program is about 40MB if whole itt theory is linked, which slows down the startup time, consider load theory modules after toplevel gets started.
-* the definition used for `div` is not suitable for proving some rules, consider find a better definition.
+* develop computational theories, corecursion, etc from NuPRL.
 
 # `flambda`
 Please don't use `flambda`, it is currently incompatible due to cross module optimization not work well with `make` style building systems. See https://github.com/ocaml/ocaml/issues/7645
