@@ -40,6 +40,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 3. Find a way to test MathBus connection.
 4. Improve `mprun`, the OCaml repl, figuring out how `Shell_p4` work with the toplevel.
 5. Libmojave's `MakePrintf` haven't been used much in MetaPRL, maybe should just consider remove it.
+6. There some issue with the SIMPLE refiner option, should fix this after have changed the preprocessor.
 
 ### TODO
 
