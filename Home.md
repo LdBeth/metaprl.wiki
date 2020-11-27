@@ -53,6 +53,13 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 * currently, theories cannot be displayed if they are not sub theories of `Shell`. Try improve this mechanism.
 * the result program is about 40MB if whole itt theory is linked, which slows down the startup time, consider load theory modules after toplevel gets started.
 * develop computational theories, corecursion, etc from NuPRL.
+    - > The list type was once a primitive in Nuprl. Later, it was defined using
+the "Mendler" fixpoint type. Now we define lists as those "co-lists"
+for which the length (a partially defined function) has a value.
+Once we show that the list iterator is well formed (see list_ind_wf)
+then we can use list as an abstract type. This "implementation" shows that
+we only need induction on `Nat` to build lists, and do not need the power
+of the Mendler fixpoint or a general inductive construction.
 * fix `ifthenelseT`, see `theories/itt/core/itt_struct2.ml`.
 
 # `flambda`
