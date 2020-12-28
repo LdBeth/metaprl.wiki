@@ -27,7 +27,9 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 
 ### WIP
 - figuring out the Omega tests, JProver etc.
-   * `arithT` cannot find contradiction in `<Γ>; (3 * a)≥1; (2 * a)≤1 ⊢ False`
+- http server sometimes `SIGSEGV`, it seems to be caused by `Lm_ssl`.
+- rewrite to more "idiomatic" OCaml code.
+- improve spell checker
 
 #### HIGH PIRO
 2. Get to understand new CamlP5 8.00 API, finish migration.
@@ -36,7 +38,6 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
    - Working with CamlP5 developers for filter module porting.
 
 #### LOW PIOR
-1. http server sometimes `SIGSEGV`, it seems getting much better when safe string issue has been fixed in C files, but I'm not sure if it is relevant.
 2. improving the browser interface, need someone good at HTTP server programming, web design.
 3. Find a way to test MathBus connection.
 4. Improve `mprun`, the OCaml repl, figuring out how `Shell_p4` work with the toplevel.
@@ -44,14 +45,12 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 6. There some issue with the SIMPLE refiner option, should fix this after have changed the preprocessor.
 
 ### TODO
-
-* consider rewrite to more idiomatic OCaml code.
 * Add fuzzy matching for `cd`, so one can write `liFor2` for `listFormation2` in the REPL.
 * continue to develop LF theory.
 * use `ocamlfind` for dependency management.
 * move from `pa_macro` to `cppo` for preprocessor.
 * currently, theories cannot be displayed if they are not sub theories of `Shell`. Try improve this mechanism.
-* the result program is about 40MB if whole itt theory is linked, which slows down the startup time, consider load theory modules after toplevel gets started.
+* the result byte code toplevel program is about 40MB if whole itt theory is linked, which slows down the startup time, consider load theory modules after toplevel gets started.
 * develop computational theories, corecursion, etc from NuPRL.
     - > The list type was once a primitive in Nuprl. Later, it was defined using
 the "Mendler" fixpoint type. Now we define lists as those "co-lists"
