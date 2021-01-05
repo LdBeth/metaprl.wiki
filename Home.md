@@ -25,12 +25,12 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 * use functions from Zarith in tactics.
 * tear apart the repo so the theories go to a separate one.
 * fix `NOTHING` handling in `pa_macro`. now SIMPLE refiner can be chosen.
+* refactored spell checker
 
 ### WIP
 - figuring out the Omega tests, JProver etc.
-- http server sometimes `SIGSEGV`, it seems to be caused by `Lm_ssl`.
+- http server sometimes `SIGSEGV`, it seems to be caused by random dirty bytes read by `Lm_ssl`.
 - rewrite to more "idiomatic" OCaml code.
-- improve spell checker
 
 #### HIGH PIRO
 2. Get to understand new CamlP5 8.00 API, finish migration.
