@@ -44,13 +44,12 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 3. Find a way to test MathBus connection.
 4. Improve `mprun`, the OCaml repl, figuring out how `Shell_p4` work with the toplevel.
 5. Libmojave's `MakePrintf` haven't been used much in MetaPRL, maybe should just consider remove it.
-6. There some issue with the SIMPLE refiner option, should fix this after have changed the preprocessor.
 
 ### TODO
 * Add fuzzy matching for `cd`, so one can write `liFor2` for `listFormation2` in the REPL.
 * continue to develop LF theory.
 * use `ocamlfind` for dependency management.
-* currently, theories cannot be displayed if they are not sub theories of `Shell`. Try improve this mechanism.
+* currently, theories cannot be displayed if they are not sub theories of `Shell`. Try improve this mechanism. Maybe just hide them.
 * the result byte code toplevel program is about 40MB if whole itt theory is linked, which slows down the startup time, consider load theory modules after toplevel gets started.
 * develop computational theories, corecursion, etc from NuPRL.
     - > The list type was once a primitive in Nuprl. Later, it was defined using
@@ -60,7 +59,8 @@ Once we show that the list iterator is well formed (see list_ind_wf)
 then we can use list as an abstract type. This "implementation" shows that
 we only need induction on `Nat` to build lists, and do not need the power
 of the Mendler fixpoint or a general inductive construction.
-* fix `ifthenelseT`, see `theories/itt/core/itt_struct2.ml`.
+* find out how to fix `ifthenelseT`, see `theories/itt/core/itt_struct2.ml`.
+* add `definition` resource so `unfoldT` `foldT` can be used instead of directly call `conv`s, and implement NuPRL style `RWW` accordingly.
 
 # `flambda`
 Please don't use `flambda`, it is currently incompatible due to cross module optimization not work well with `make` style building systems. See https://github.com/ocaml/ocaml/issues/7645
