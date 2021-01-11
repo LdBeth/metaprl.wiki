@@ -47,6 +47,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 
 ### TODO
 * Add fuzzy matching for `cd`, so one can write `liFor2` for `listFormation2` in the REPL.
+* Add registry for jumping between recently viewed proof nodes.
 * continue to develop LF theory.
 * use `ocamlfind` for dependency management.
 * currently, theories cannot be displayed if they are not sub theories of `Shell`. Try improve this mechanism. Maybe just hide them.
