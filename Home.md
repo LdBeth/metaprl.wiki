@@ -34,14 +34,14 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 - Print proof terms like Nuprl, that only the changed assumptions are displayed in subgoals. This should be implemented in `Proof_edit` module.
 
 #### HIGH PIRO
-2. Get to understand new CamlP5 8.00 API, finish migration.
+1. Get to understand new CamlP5 8.00 API, finish migration.
    - Completely rewrite `filter_ocaml`, consider using some code generation techniques. Consider remove some never used features, such as OOP.
    - Workout the term grammar, implement a replacement to `pa_o` with minimal supports to OCaml grammar. First test this grammar on 7.13 branch.
    - Working with CamlP5 developers for filter module porting.
-3. The `TERMS_std` implementation is broken, curious `SIGSEGV` occurs.
+2. The `TERMS_std` implementation is broken, curious `SIGSEGV` occurs. This could be caused by the use of `Obj` in `refiner/refiner/refine.ml`.
 
 #### LOW PIOR
-2. improving the browser interface, need someone good at HTTP server programming, web design.
+1. improving the browser interface, need someone good at HTTP server programming, web design.
 3. Find a way to test MathBus connection.
 4. Improve `mprun`, the OCaml repl, figuring out how `Shell_p4` work with the toplevel.
 5. Libmojave's `MakePrintf` haven't been used much in MetaPRL, maybe should just consider remove it.
