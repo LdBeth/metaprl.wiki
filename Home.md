@@ -38,7 +38,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
    - Completely rewrite `filter_ocaml`, consider using some code generation techniques. Consider remove some never used features, such as OOP.
    - Workout the term grammar, implement a replacement to `pa_o` with minimal supports to OCaml grammar. First test this grammar on 7.13 branch.
    - Working with CamlP5 developers for filter module porting.
-2. The `TERMS_std` implementation is broken, curious `SIGSEGV` occurs. This could be caused by the use of `Obj` in `refiner/refiner/refine.ml`.
+2. The `TERMS_std` implementation mismatches the `ds` version. (`SIGSEGV` occurs if the cache files are not cleaned up)
 
 #### LOW PIOR
 1. improving the browser interface, need someone good at HTTP server programming, web design.
