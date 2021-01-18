@@ -38,13 +38,13 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
    - Completely rewrite `filter_ocaml`, consider using some code generation techniques. Consider remove some never used features, such as OOP.
    - Workout the term grammar, implement a replacement to `pa_o` with minimal supports to OCaml grammar. First test this grammar on 7.13 branch.
    - Working with CamlP5 developers for filter module porting.
-2. The `TERMS_std` implementation mismatches the `ds` version. (`SIGSEGV` occurs if the cache files are not cleaned up)
 
 #### LOW PIOR
 1. improving the browser interface, need someone good at HTTP server programming, web design.
 3. Find a way to test MathBus connection.
 4. Improve `mprun`, the OCaml repl, figuring out how `Shell_p4` work with the toplevel.
 5. Libmojave's `MakePrintf` haven't been used much in MetaPRL, maybe should just consider remove it.
+5. The `TERMS_std` implementation mismatches the `ds` version. (`SIGSEGV` occurs if the cache files are not cleaned up). Mostly address related issues such as `find_subterm` etc. moved to low priority because majority of proofs are not yet affected.
 
 ### TODO
 * Add fuzzy matching for `cd`, so one can write `liFor2` for `listFormation2` in the REPL.
