@@ -64,6 +64,7 @@ of the Mendler fixpoint or a general inductive construction.
 * find out how to fix `ifthenelseT`, see `theories/itt/core/itt_struct2.ml`.
 * add `definition` resource so `unfoldT` `foldT` can be used instead of directly call `conv`s, and implement NuPRL style `RWW` accordingly.
 * soft abstraction, which should be easy with the resource mechanism.
+* implement file base compression
 
 # `flambda`
 Please don't use `flambda`, it is currently incompatible due to cross module optimization not work well with `make` style building systems. See https://github.com/ocaml/ocaml/issues/7645
