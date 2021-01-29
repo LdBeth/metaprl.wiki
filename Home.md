@@ -32,6 +32,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 - http server sometimes `SIGSEGV`, it seems to be caused by random dirty bytes read by `Lm_ssl`.
 - rewrite to more "idiomatic" OCaml code.
 - Print proof terms like Nuprl, that only the changed assumptions are displayed in subgoals. This should be implemented in `Proof_edit` module.
+- The `Lm_splay_linear_set` has some bug when splay on lazy/offset values.
 
 #### HIGH PIRO
 1. Get to understand new CamlP5 8.00 API, finish migration.
