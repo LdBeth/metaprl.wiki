@@ -85,6 +85,7 @@ Consider add "hashconsing" to term data structures. Also we might use auto code 
 # Ensemble
 
 The Ensemble based distributed refiner haven't been used in MetaPRL for a long period. Ensemble has been revived in https://github.com/chetmurthy/ensemble and the latest version works on 4.10.0. (with the `--safe-string` thing disabled).
+However, MetaPRL uses a very old version of ensemble, so the server program needs to be rewritten.
 It might be possible to use Multicore OCaml as a candidate for multiple threads refiner.
 
 # OMake
