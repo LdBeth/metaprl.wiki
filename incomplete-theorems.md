@@ -1,0 +1,27 @@
+# Itt_core
+
+```
+Status: /itt_bunion/bunionElimination_eq is a derived object with an incomplete proof (2 rule boxes, 31 primitive steps)
+Status: /itt_int_ext/div_indReduce is a derived object with an incomplete proof (1 rule boxes, 397 primitive steps)
+Status: /itt_int_ext/div_wf is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_int_ext/lt_divMono is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_int_ext/add_divReduce is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_int_ext/div_Assoc is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_int_ext/rem_neg is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_int_ext/rem_indReduce is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_record_renaming/rename_rcrd_reduce2 is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_record_renaming/rename_rcrd_reduce3 is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_record_renaming/rename_empty_rcrd is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_record_renaming/rename_rw2 is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_record_renaming/rename_rw3 is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_record_renaming/rename_fields is a derived object with an incomplete proof (1 rule boxes, 9 primitive steps)
+Status: /itt_record_renaming/mul_add_cancel is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_record_renaming/add_mul_cancel is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_record_renaming/additive_reduce is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_record_renaming/mult_is_power is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_record_renaming/power_is_mult is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_record_renaming/reverse_order_cancel is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_record_renaming/reverse_order_rw is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_record_renaming/max_rev_rw is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+Status: /itt_record_renaming/min_rev_rw is a derived object with an incomplete proof (0 rule boxes, 1 primitive steps)
+```
