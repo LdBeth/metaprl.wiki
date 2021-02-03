@@ -26,6 +26,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 * tear apart the repo so the theories go to a separate one.
 * fix `NOTHING` handling in `pa_macro`. now SIMPLE refiner can be chosen.
 * refactored spell checker
+* fixed `ifthenelseT`
 
 ### WIP
 - figuring out the Omega tests, JProver etc.
@@ -62,7 +63,6 @@ Once we show that the list iterator is well formed (see list_ind_wf)
 then we can use list as an abstract type. This "implementation" shows that
 we only need induction on `Nat` to build lists, and do not need the power
 of the Mendler fixpoint or a general inductive construction.
-* find out how to fix `ifthenelseT`, see `theories/itt/core/itt_struct2.ml`.
 * add `definition` resource so `unfoldT` `foldT` can be used instead of directly call `conv`s, and implement NuPRL style `RWW` accordingly.
 * soft abstraction, which should be easy with the resource mechanism.
 * implement file base compression
