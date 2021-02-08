@@ -27,6 +27,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 * fix `NOTHING` handling in `pa_macro`. now SIMPLE refiner can be chosen.
 * refactored spell checker
 * fixed `ifthenelseT`
+* Now comments and summary items are not save in `prla/prlb` files.
 
 ### WIP
 - figuring out the Omega tests, JProver etc.
