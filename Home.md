@@ -96,3 +96,7 @@ OMake was created as the primary building system used by MetaPRL. Recent version
 # Zarith
 
 MetaPRL now depends on Zarith, which requires either GMP or MPIR.
+
+# LZ4
+
+Experimental support for compressing theory files.
