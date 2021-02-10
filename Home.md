@@ -28,6 +28,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 * refactored spell checker
 * fixed `ifthenelseT`
 * Now comments and summary items are not save in `prla/prlb` files.
+* base file compression
 
 ### WIP
 - figuring out the Omega tests, JProver etc.
@@ -66,7 +67,6 @@ we only need induction on `Nat` to build lists, and do not need the power
 of the Mendler fixpoint or a general inductive construction.
 * add `definition` resource so `unfoldT` `foldT` can be used instead of directly call `conv`s, and implement NuPRL style `RWW` accordingly.
 * soft abstraction, which should be easy with the resource mechanism.
-* implement file base compression
 
 # `flambda`
 Please don't use `flambda`, it is currently incompatible due to cross module optimization not work well with `make` style building systems. See https://github.com/ocaml/ocaml/issues/7645
