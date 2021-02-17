@@ -2,7 +2,9 @@ Welcome to the metaprl wiki!
 
 # Progress on porting
 
-with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7.12 lacks `cmx` version of some files.
+The `main` branch works with OCaml 4.11 and CamlP5 7.13 for 7.12 lacks `cmx` version of some files.
+
+The `camlp5-8.00` works with OCaml 4.11 and CamlP5 [`e0fa35f`](https://github.com/camlp5/camlp5/commit/e0fa35f232c50a36c355a346a030310f5133d6a1) for the CamlP-8.00 release has a bug.
 
 *Please consider leave a message here if you're interested in contributing/using MetaPRL.*
 
@@ -29,6 +31,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 * fixed `ifthenelseT`
 * Now comments and summary items are not save in `prla/prlb` files.
 * base file compression
+* port to camlp5-8.00 is almost done.
 
 ### WIP
 - figuring out the Omega tests, JProver etc.
@@ -38,10 +41,7 @@ with OCaml 4.11 and CamlP5 <s>8.00-alpha not done yet</s> <s>7.12</s> 7.13 for 7
 - The `Lm_splay_linear_set` has some bug when splay on lazy/offset values.
 
 #### HIGH PIRO
-1. Get to understand new CamlP5 8.00 API, finish migration.
-   - Completely rewrite `filter_ocaml`, consider using some code generation techniques. Consider remove some never used features, such as OOP.
-   - Workout the term grammar, implement a replacement to `pa_o` with minimal supports to OCaml grammar. First test this grammar on 7.13 branch.
-   - Working with CamlP5 developers for filter module porting.
+1. need to find a new method reddening OCaml ast.
 
 #### LOW PIOR
 1. improving the browser interface, need someone good at HTTP server programming, web design.
@@ -75,9 +75,9 @@ Please don't use `flambda`, it is currently incompatible due to cross module opt
 
 * `main/pcaml.cmx` and `main/reloc.cmx` needs to be copied to camlp5 install dir
 
-# CamlP5 8.00 API
+# CamlP5 8.00
 
-The 8.00-alpha API is undocumented, however syntax changes can be referred in https://github.com/camlp5/camlp5/blob/master/test/quot_r.ml
+Port to 8.00 is almost done. The only extra file needed to copy is `odyl/odyl_main`, however this should be fixed soon.
 
 ## PPX
 
