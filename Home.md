@@ -34,20 +34,21 @@ The `camlp5-8.00` works with OCaml 4.11 and CamlP5 [`e0fa35f`](https://github.co
 * port to camlp5-8.00 is almost done.
 
 ### WIP
-- figuring out the Omega tests, JProver etc.
+- figuring out the various algorithms used for proving.
 - http server sometimes `SIGSEGV`, it seems to be caused by random dirty bytes read by the server. this happens when http server related files been changes, probably marshaler errors.
 - rewrite to more "idiomatic" OCaml code.
 - Print proof terms like Nuprl, that only the changed assumptions are displayed in subgoals. This should be implemented in `Proof_edit` module.
-- The `Lm_splay_linear_set` has some bug when splay on lazy/offset values.
+- The `Lm_splay_linear_set` has some bug when splay on lazy/offset values. Consider either rewrite it or design a new one.
 
 #### HIGH PIRO
-1. need to find a new method reddening OCaml ast.
+1. make the first release with CamlP5 8.00 integration.
 
 #### LOW PIOR
 1. improving the browser interface, need someone good at HTTP server programming, web design.
 3. Find a way to test MathBus connection.
-4. Improve `mprun`, the OCaml repl, figuring out how `Shell_p4` work with the toplevel.
+4. Improving `mprun`, the OCaml repl, figuring out how `Shell_p4` work with the toplevel.
 5. Libmojave's `MakePrintf` haven't been used much in MetaPRL, maybe should just consider remove it.
+6. Improving performance of `Lm_rformat`, or replace it with something capable pretty print MetaPRL's stuff.
 5. The `TERMS_std` implementation mismatches the `ds` version. (`SIGSEGV` occurs if the cache files are not cleaned up). Mostly address related issues such as `find_subterm` etc. moved to low priority because majority of proofs are not yet affected.
 
 ### TODO
@@ -66,10 +67,12 @@ then we can use list as an abstract type. This "implementation" shows that
 we only need induction on `Nat` to build lists, and do not need the power
 of the Mendler fixpoint or a general inductive construction.
 * add `definition` resource so `unfoldT` `foldT` can be used instead of directly call `conv`s, and implement NuPRL style `RWW` accordingly.
+* fix the "derived" rule/rw function.
 * soft abstraction, which should be easy with the resource mechanism.
+* redesign the code listing, what I want is actually something resembles WEB.
 
 # `flambda`
-Please don't use `flambda`, it is currently incompatible due to cross module optimization not work well with `make` style building systems. See https://github.com/ocaml/ocaml/issues/7645
+Please don't use `flambda`, it is currently incompatible due to cross module optimization not working well with `make` style building systems. See https://github.com/ocaml/ocaml/issues/7645
 
 # CamlP5 7.13
 
