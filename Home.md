@@ -32,10 +32,11 @@ The `camlp5-8.00` works with OCaml 4.11 and CamlP5 [`e0fa35f`](https://github.co
 * Now comments and summary items are not save in `prla/prlb` files.
 * base file compression
 * port to camlp5-8.00 is almost done.
+* added readline completion
 
 ### WIP
 - figuring out the various algorithms used for proving.
-- http server sometimes `SIGSEGV`, it seems to be caused by random dirty bytes read by the server. this happens when http server related files been changes, probably marshaler errors.
+- http server sometimes `SIGSEGV`, it seems to be caused by random dirty bytes read by the server. This could also be `lm_ssl.c` not cooperating with GC.
 - rewrite to more "idiomatic" OCaml code.
 - Print proof terms like Nuprl, that only the changed assumptions are displayed in subgoals. This should be implemented in `Proof_edit` module.
 - The `Lm_splay_linear_set` has some bug when splay on lazy/offset values. Consider either rewrite it or design a new one.
