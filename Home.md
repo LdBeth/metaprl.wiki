@@ -71,6 +71,7 @@ of the Mendler fixpoint or a general inductive construction.
 * fix the "derived" rule/rw function.
 * soft abstraction, which should be easy with the resource mechanism.
 * redesign the code listing, what I want is actually something resembles WEB.
+* Port `Coqrewrite` to MetaPRL, design a way to emulate typeclass.
 
 # `flambda`
 Please don't use `flambda`, it is currently incompatible due to cross module optimization not working well with `make` style building systems. See https://github.com/ocaml/ocaml/issues/7645
