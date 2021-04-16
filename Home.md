@@ -38,8 +38,8 @@ The `camlp5-8.00` works with OCaml 4.11 and CamlP5 [`e0fa35f`](https://github.co
 - figuring out the various algorithms used for proving.
 - http server sometimes `SIGSEGV`, it seems to be caused by random dirty bytes read by the server. This could also be `lm_ssl.c` not cooperating with GC.
 - rewrite to more "idiomatic" OCaml code.
-- Print proof terms like Nuprl, that only the changed assumptions are displayed in subgoals. This should be implemented in `Proof_edit` module.
 - The `Lm_splay_linear_set` has some bug when splay on lazy/offset values. Consider either rewrite it or design a new one.
+- implement term comments. update `.prla` files accordingly.
 
 #### HIGH PIRO
 1. make the first release with CamlP5 8.00 integration.
@@ -51,6 +51,7 @@ The `camlp5-8.00` works with OCaml 4.11 and CamlP5 [`e0fa35f`](https://github.co
 5. Libmojave's `MakePrintf` haven't been used much in MetaPRL, maybe should just consider remove it.
 6. Improving performance of `Lm_rformat`, or replace it with something capable pretty print MetaPRL's stuff.
 5. The `TERMS_std` implementation mismatches the `ds` version. (`SIGSEGV` occurs if the cache files are not cleaned up). Mostly address related issues such as `find_subterm` etc. moved to low priority because majority of proofs are not yet affected.
+7. Print proof terms like Nuprl, that only the changed assumptions are displayed in subgoals. This should be implemented in `Proof_edit` module.
 
 ### TODO
 * Add fuzzy matching for `cd`, so one can write `liFor2` for `listFormation2` in the REPL.
